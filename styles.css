@@ -1,1 +1,87 @@
-/* your code here */
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.footer {
+    background: #000;
+    color: #ccc;
+    padding: 30px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+    margin: 0;
+}
+
+/* Social icons */
+.social a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background: #333;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    margin-left: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Columns */
+.links-area {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.col h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.col a, .col p {
+    display: block;
+    color: #ccc;
+    margin: 6px 0;
+    text-decoration: none;
+}
+
+.col a:hover {
+    color: white;
+}
+
+/* Bottom bar */
+.bottom {
+    margin-top: 25px;
+    background: #222;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+    .links-area {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .top {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
